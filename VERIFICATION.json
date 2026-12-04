@@ -1,0 +1,18 @@
+{
+ "service": "actionproof",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 9 passed in 1.61s ===============================",
+ "test_files": 1,
+ "seconds": 3.42,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": [
+  "e324-fractional-hitting-2026-11-25",
+  "e394m-compaction-2026-11-26",
+  "e397r-per-replica-proofs-2026-11-26",
+  "e399r-cross-host-proof-2026-11-26",
+  "e437r-lineage-retraction-2026-11-27",
+  "e454n-vote-action-binding-2026-11-27"
+ ]
+}
